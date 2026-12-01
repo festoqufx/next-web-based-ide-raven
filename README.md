@@ -29,3 +29,4 @@
 - Built-in utilities for formatting, reset, theme switching, download, and opening preview in a new tab.
 - Shareable URL support with UTF-8-safe encoding and clipboard-aware error handling.
 - Enhanced live console capture with compile-session isolation and unhandled promise rejection reporting.
+
