@@ -32,6 +32,10 @@
 - Shareable URL support with UTF-8-safe encoding and clipboard-aware error handling.
 - Enhanced live console capture with compile-session isolation and unhandled promise rejection reporting.
 
+
+11111111
+
+
 ## Highlights
 
 - Live HTML/CSS/JS editing with instant preview updates.
