@@ -66,8 +66,6 @@
 
 
 
-
-
 ## Highlights
 
 - Live HTML/CSS/JS editing with instant preview updates.
